@@ -947,6 +947,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/axway-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -1500,8 +1503,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-apicentral-credential-expire-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-apicentral-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1605,8 +1608,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-application-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-application-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1614,8 +1617,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-client-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-client-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1623,8 +1626,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-com-appcelerator-platform-org-user-create-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-comappceleratorplatformorgusercreate-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1635,11 +1638,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-custom-query-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-custom-query-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-customquery-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1647,8 +1650,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-data-export-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-dataexport-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1656,14 +1659,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-default-fields-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-defaultfields-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-domain-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-domain-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1671,8 +1674,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-entitlement-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-entitlement-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1725,11 +1728,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-identity-provider-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-identity-provider-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-identityprovider-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1737,11 +1740,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-marketplace-create-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-marketplace-settings-update-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-marketplaceaidisable-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -1824,17 +1827,17 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-password-policy-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-passwordpolicy-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-platform-org-user-role-update-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-platform-session-create-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-platformactivationaccess-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2031,8 +2034,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-response-metadata-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-response-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2040,8 +2043,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-role-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-role-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2049,14 +2052,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-session-info-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-sessioninfo-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-subscription-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-subscription-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2067,8 +2070,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-team-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-team-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2076,8 +2079,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-usage-entry-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-usageentry-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2085,14 +2088,14 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-user-device-list-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-user-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/axway-user-teams-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/axway-userdevice-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2639,6 +2642,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -2700,6 +2706,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/axway-llms.txt:
